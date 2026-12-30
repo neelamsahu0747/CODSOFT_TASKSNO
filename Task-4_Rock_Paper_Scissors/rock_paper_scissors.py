@@ -36,15 +36,15 @@ while True:
     #f Call the play function
     play()
     # Ask to play again
-    again = input("Do you want to play again (yes/no):")
-    if again.lower()=="yes":
+    again = input("Do you want to play again (yes/no):").lower()
+    while again not in ["yes","no"]:
+        print("\nPlease select a valid choice!")
+        again = input("Do you want to play again (yes/no):").lower()
+    if again=="yes":
         continue
-    elif again.lower() == "no":
+    elif again== "no":
         print("\n----------------Thank you for playing.----------------")
         print("-------------------Have a nice day!--------------------")
-        break
-    else:
-        print("\nPlease select a valid choice!")
         break
             
    
